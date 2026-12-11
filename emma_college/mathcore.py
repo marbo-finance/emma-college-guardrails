@@ -30,12 +30,19 @@ class Unsupported(ValueError):
     """The expression is outside what this module handles exactly."""
 
 
+# Far beyond any grade 8-9 exercise; larger inputs are refused instead of computed.
+MAX_RADICAND = 10 ** 12
+MAX_EXPONENT = 100
+
+
 # ---------------------------------------------------------------------------
 # value types
 # ---------------------------------------------------------------------------
 
 def _squarefree(n: int) -> tuple[int, int]:
     """Return (k, m) with n == k*k*m and m squarefree."""
+    if n > MAX_RADICAND:  # trial division would freeze the process on a pupil's message
+        raise Unsupported("number under the square root too large")
     k, m, p = 1, n, 2
     while p * p <= m:
         while m % (p * p) == 0:
@@ -447,6 +454,8 @@ def _div(a: Value, b: Value) -> Value:
 
 
 def _pow(a: Value, n: int) -> Value:
+    if abs(n) > MAX_EXPONENT:  # repeated multiplication would freeze the process
+        raise Unsupported("exponent too large")
     if isinstance(a, Poly):
         if n >= 0:
             return a ** n
