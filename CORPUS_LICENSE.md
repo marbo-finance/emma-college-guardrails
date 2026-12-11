@@ -15,7 +15,7 @@ Attribution 4.0 International (CC BY 4.0)** :
 Texte complet de la licence : https://creativecommons.org/licenses/by/4.0/deed.fr
 
 Vous êtes libre de partager et d'adapter ces données, y compris à des fins
-commerciales, à condition de créditer MARBO FINANCE et d'indiquer si des
+commerciales, à condition de créditer KidVie et d'indiquer si des
 modifications ont été faites.
 
 Le code (`emma_layer.py`, `curriculum.py`, `provider.py`, `emma_college/`,

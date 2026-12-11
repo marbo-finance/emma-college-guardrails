@@ -19,7 +19,7 @@ used as a maths tutor for French *4e* and *3e* pupils (ages 13–15) and
 
 > Status: **v0.2, research prototype.** Not teacher-validated yet, no
 > accessibility audit, heuristics rather than proofs. Limits are listed
-> up-front below. Published by MARBO FINANCE (Massy) as the public part of an
+> up-front below. Published by KidVie (Massy) as the public part of an
 > Édu-Up application (call planned for March 2027).
 
 ## Try it in 10 minutes (teachers)
