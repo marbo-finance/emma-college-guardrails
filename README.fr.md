@@ -22,7 +22,7 @@ façon déterministe** avant qu'un enfant la lise :
 
 > Statut : **v0.2, prototype de recherche.** Pas encore validé par des
 > enseignants, pas d'audit d'accessibilité, des heuristiques et non des
-> preuves. Les limites sont annoncées plus bas. Publié par MARBO FINANCE
+> preuves. Les limites sont annoncées plus bas. Publié par KidVie
 > (Massy), partie publique d'un dossier Édu-Up (session visée : mars 2027).
 
 ## L'essayer en 10 minutes (enseignants)
